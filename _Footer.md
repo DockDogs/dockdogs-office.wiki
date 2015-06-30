@@ -1,1 +1,1 @@
-(C) 2015 DockDogs Worldwide, All Rights Reserved.
+<copy> 2015 DockDogs Worldwide, All Rights Reserved.
