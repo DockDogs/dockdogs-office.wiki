@@ -5,7 +5,9 @@
 |:-------------------|:-------------|:-------------|
 | DockDogs           | 330.241.4975 | 330.241.4976 |
 | BADASS Dash        | 330.441.4255 | 330.441.4255 |
-| Brian Sharenow/FMG | 708.485.9230 | 708.485.9230 |
+| Brian Sharenow/FMG | 708.485.9230 |              |
+| Dueling Dogs       | 330.968.2002 | 330.968.2002 |
+
 
 ## Extensions & Direct Dial Lines
 
@@ -37,7 +39,7 @@
 * While on a call click **XFER**, enter extension, press **DIAL**, wait for person to pick-up and speak to them. If they'd like to accept the call click **XFER**.
 
 #### Transferring a call to Voicemail
-* While on a call click **BXFER**, *0 ext # (example: *022 would transfer to Grant's voicemail)*
+* While on a call click **BXFER**, *0 ext # (example: **022 would transfer to Grant's voicemail)
 
 #### Checking Voicemail
 * Click on the envelope icon on your phone, enter password, follow prompts.
