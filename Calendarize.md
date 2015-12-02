@@ -12,8 +12,10 @@
 * Click "Calendarize" in the left hand menu
 * Click "Events" in the left hand menu
 * Locate the event you're looking for by using the pagination or search based on the name of the event.
-* Click "Edit Event" 
+* * Click "Edit Event" 
 
 #### Edits that need to be completed for EACH & EVERY EVENT
-* Template Defaults Reset
-![Reset Template](http://imgur.com/Am66zCm)
+* Template Defaults Reset (**Click "Reset to default template"**)
+![screenshot12-2-1510.42.png](https://bitbucket.org/repo/zzMEb8/images/504163404-screenshot12-2-1510.42.png)
+* "Update" Published Post in right hand side bar (top of page)
+![screenshot12-2-1510.42-1.png](https://bitbucket.org/repo/zzMEb8/images/129055887-screenshot12-2-1510.42-1.png)
