@@ -12,7 +12,7 @@
 * Click "Calendarize" in the left hand menu
 * Click "Events" in the left hand menu
 * Locate the event you're looking for by using the pagination or search based on the name of the event.
-* * Click "Edit Event" 
+* Click "Edit Event" 
 
 #### Edits that need to be completed for EACH & EVERY EVENT
 * Template Defaults Reset (**Click "Reset to default template"**)
